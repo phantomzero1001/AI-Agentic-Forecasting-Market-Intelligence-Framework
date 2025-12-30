@@ -37,12 +37,12 @@ search_engine_id = api_key_info['search_engine_id']
 # Disable Docker usage in AutoGen
 os.environ["AUTOGEN_USE_DOCKER"] = "False"
 
-out_dir = 'C:\\Users\\bhsh1004\\Desktop\\NOTEBOOKS_TESTS\\Hack_Fest_2025\\ouptut\\'
+out_dir = 'C:\\Users\\ouptut\\'
 
 
-path1 = r'C:\Users\bhsh1004\Downloads\Synergistic Agents Teams Channel\us_spirits_purchase_data.csv'
-path2 = r'C:\Users\bhsh1004\Downloads\Synergistic Agents Teams Channel\clusters.csv'
-path3 = r'C:\Users\bhsh1004\Downloads\Synergistic Agents Teams Channel\products.csv'
+path1 = r'us_spirits_purchase_data.csv'
+path2 = r'clusters.csv'
+path3 = r'products.csv'
 
 print('Reading datasets ...')
 df1 = pd.read_csv(path1)
